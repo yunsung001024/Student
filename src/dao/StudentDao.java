@@ -20,7 +20,7 @@ public class StudentDao {
 	
 	public StudentDao() {
 		//students = new StudentDto[10];
-		count = 3;
+		count = 3 ;
 	}
 	
 	public void insert() {
